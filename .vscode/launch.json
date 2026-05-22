@@ -1,0 +1,27 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "FFFMPEGapp",
+            "type": "cppdbg",
+            "request": "launch",
+
+            "program": "${command:cmake.launchTargetPath}",
+
+            "cwd": "${workspaceFolder}",
+
+            "externalConsole": true,
+
+            "MIMode": "gdb",
+
+            "miDebuggerPath": "C:/winlibs/mingw64/bin/gdb.exe",
+
+            "environment": [
+                {
+                    "name": "PATH",
+                    "value": "C:/winlibs/mingw64/bin;${env:PATH}"
+                }
+            ]
+        }
+    ]
+}
